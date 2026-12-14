@@ -49,17 +49,6 @@
     .hero p, .section-intro { color: var(--muted); max-width: 650px; }
     .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
     .btn.primary { background: linear-gradient(110deg, var(--accent), var(--accent-2)); color: #07111f; border: 0; font-weight: 800; }
-    .hero-card {
-      background: radial-gradient(circle at top right, rgba(102,217,239,.2), transparent 48%), var(--surface);
-      border: 1px solid var(--border); border-radius: 26px; padding: 30px; box-shadow: var(--shadow);
-    }
-    .avatar { width: 76px; height: 76px; border-radius: 22px; display: grid; place-items: center; background: linear-gradient(135deg,var(--accent),var(--accent-2)); color: #08111f; font-size: 1.8rem; font-weight: 900; margin-bottom: 20px; }
-    .hero-card h2 { font-size: 1.25rem; margin-bottom: 6px; }
-    .hero-card p { color: var(--muted); font-size: .94rem; }
-    .quick-facts { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; margin-top: 22px; }
-    .fact { background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; padding: 12px; }
-    .fact strong { display: block; color: var(--accent); font-size: 1.15rem; }
-    .fact small { color: var(--muted); }
     section { padding: 76px 0; }
     .section-head { margin-bottom: 30px; }
     .section-head h2 { font-size: clamp(1.8rem,4vw,2.5rem); letter-spacing: -.8px; }
@@ -101,7 +90,6 @@
       .nav { flex-direction: column; }
       nav { justify-content: flex-start; }
       .grid, .mission-grid { grid-template-columns: 1fr; }
-      .quick-facts { grid-template-columns: repeat(2,1fr); }
     }
   </style>
 </head>
@@ -160,6 +148,90 @@
             <p>Yashodham High School and Jr. College, Mumbai</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">What I work with</div><h2>Technical Skills</h2></div>
+        <div class="grid">
+          <article class="card"><h3>Programming & Core Concepts</h3><div class="tag-list"><span class="tag">Core Java</span><span class="tag">Dart</span><span class="tag">OOP</span><span class="tag">Exception Handling</span><span class="tag">Collections</span><span class="tag">File Handling</span></div></article>
+          <article class="card"><h3>Web & Database</h3><div class="tag-list"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">MERN Stack</span><span class="tag">MongoDB (Learning)</span><span class="tag">Express.js (Learning)</span><span class="tag">React (Learning)</span><span class="tag">Node.js (Learning)</span><span class="tag">JDBC (Basic)</span></div></article>
+          <article class="card"><h3>Mobile Development</h3><div class="tag-list"><span class="tag">Flutter</span><span class="tag">Dart</span></div></article>
+          <article class="card"><h3>Professional Skills</h3><div class="tag-list"><span class="tag">Problem Solving</span><span class="tag">Analytical Thinking</span><span class="tag">Debugging</span><span class="tag">Adaptability</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Things I've built</div><h2>Projects</h2></div>
+        <div class="grid">
+          <article class="card"><h3>Expense Tracker</h3><p class="period">February 2026</p><p>Developed an expense tracker with AI assistance. Implemented features to add, edit and delete income and expense records.</p><div class="tag-list"><span class="tag">Expense Management</span><span class="tag">CRUD Operations</span></div><div class="socials"><a class="btn primary" href="https://app-99gs6xf6tedd.appmedo.com/" target="_blank" rel="noopener">Live Demo ↗</a></div></article>
+          <article class="card"><h3>Exam Countdown</h3><p class="period">December 2025 – February 2026</p><p>A Flutter mobile application developed using Dart that displays a live countdown to upcoming examinations.</p><div class="tag-list"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Mobile App</span></div></article>
+          <article class="card"><h3>Personal Portfolio</h3><p>A responsive personal website presenting my background, education, skills and projects.</p><div class="tag-list"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><div class="socials"><a class="btn primary" href="https://siddhant160406.github.io/Siddhant-Portfolio/" target="_blank" rel="noopener">Live Portfolio ↗</a></div></article>
+          <article class="card"><h3>Bharatiya Law Bot</h3><p>A collaborative project developed with a friend. Explore the live application to learn more about the project.</p><div class="tag-list"><span class="tag">Collaborative Project</span></div><div class="socials"><a class="btn primary" href="https://bharatiya-law-bot.onrender.com/" target="_blank" rel="noopener">Live Demo ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Learning beyond the classroom</div><h2>Certifications</h2></div>
+        <div class="grid">
+          <article class="card"><h3>Six Sigma White Belt</h3><p>Council for Six Sigma Certification (CSSC) · December 2026</p></article>
+          <article class="card"><h3>Unlocking AI for Everyone</h3><p>Microsoft & Skill India · Beginner, NSQF Level 2 · June 2026</p></article>
+          <article class="card"><h3>Fundamentals of Artificial Intelligence</h3><p>Level 2 · June 2026</p></article>
+          <article class="card"><h3>YUVAi – AI for All</h3><p>AI fundamentals, generative AI concepts and responsible AI · 2025</p></article>
+          <article class="card"><h3>Personal Finance – Investment Options: Making Your Money Grow!</h3><p>Skill India Digital Hub · GO BPO Services Pvt. Ltd. · July 2026</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission">
+      <div class="container">
+        <div class="mission">
+          <div class="eyebrow">The next chapter of my developer journey</div>
+          <h2>MY NEXT MISSION</h2>
+          <p class="mission-lead">From learning to building. From ideas to impact. My mission is to turn technical knowledge into practical solutions, create meaningful applications and grow into a capable full-stack developer.</p>
+          <div class="mission-grid">
+            <article class="mission-item"><b>01 — Master Full-Stack Development</b><p>Strengthen my MERN Stack skills and build complete web applications.</p></article>
+            <article class="mission-item"><b>02 — Explore AI & Innovation</b><p>Learn how AI can solve real-world problems and create useful AI-powered projects.</p></article>
+            <article class="mission-item"><b>03 — Build Real-World Projects</b><p>Turn creative ideas into practical applications that people can actually use.</p></article>
+            <article class="mission-item"><b>04 — Become Industry-Ready</b><p>Gain hands-on experience, improve problem-solving and prepare for professional opportunities.</p></article>
+          </div>
+          <p style="margin-top:25px;font-weight:750;position:relative;z-index:1">“The journey doesn't end with what I've built. It begins with what I'm determined to build next.”</p>
+          <div class="socials" style="position:relative;z-index:1">
+            <a class="btn primary" href="https://github.com/siddhant160406" target="_blank" rel="noopener">Explore GitHub ↗</a>
+            <a class="btn" href="https://www.linkedin.com/in/siddhant-tripathi-9840633a3" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+            <a class="btn" href="mailto:tripathisiddhant2006@gmail.com">Email Me ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> Siddhant Dindayal Tripathi · Designed with curiosity and code.</div></footer>
+  <button id="topBtn" type="button" aria-label="Back to top">↑</button>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    if (savedTheme === 'light') document.body.classList.add('light');
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+      localStorage.setItem('portfolio-theme', document.body.classList.contains('light') ? 'light' : 'dark');
+    });
+
+    const topBtn = document.getElementById('topBtn');
+    window.addEventListener('scroll', () => {
+      topBtn.style.display = window.scrollY > 350 ? 'block' : 'none';
+    });
+    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>      </div>
       </div>
     </section>
 
