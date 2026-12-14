@@ -829,6 +829,372 @@
                             A responsive personal website showcasing
                             my education, technical skills, projects
                             and professional profile.
+                        </p>n: 0;
+            padding: 12px 17px;
+            border-radius: 8px;
+            box-shadow: 0 4px 14px #17203325;
+        }
+
+        /* Dark theme colours */
+        body.dark-mode {
+            background: #111827;
+            color: #f8fafc;
+            --light: #1f2937;
+            --gray: #cbd5e1;
+            --border: #374151;
+        }
+
+        body.dark-mode header {
+            background: rgba(17, 24, 39, 0.97);
+            border-color: var(--border);
+        }
+
+        body.dark-mode .site-name,
+        body.dark-mode nav a,
+        body.dark-mode .hero h2,
+        body.dark-mode .section-heading h2,
+        body.dark-mode .about-card h3,
+        body.dark-mode .project-content h3,
+        body.dark-mode .contact-info h3 {
+            color: #f8fafc;
+        }
+
+        body.dark-mode .hero {
+            background: radial-gradient(circle at 90% 20%, #1e3a5f, transparent 38%), #172033;
+        }
+
+        body.dark-mode .about-card,
+        body.dark-mode .education-card,
+        body.dark-mode .skill-card,
+        body.dark-mode .cert-card,
+        body.dark-mode .projects,
+        body.dark-mode .contact {
+            background: #1f2937;
+            border-color: var(--border);
+        }
+
+        body.dark-mode .project-card,
+        body.dark-mode form {
+            background: #273449;
+            border-color: var(--border);
+        }
+
+        body.dark-mode input,
+        body.dark-mode textarea {
+            background: #111827;
+            color: #f8fafc;
+            border-color: #4b5563;
+        }
+
+        body.dark-mode .tech {
+            background: #1e3a5f;
+            color: #bfdbfe;
+        }
+
+        body.dark-mode .theme-toggle {
+            background: #1f2937;
+            color: #bfdbfe;
+        }
+
+        body.dark-mode .theme-toggle:hover {
+            background: var(--blue);
+            color: white;
+        }
+
+        @media (max-width: 800px) {
+            header {
+                flex-wrap: wrap;
+            }
+
+            .theme-toggle {
+                margin-top: 2px;
+            }
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 800px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                gap: 14px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid,
+            .project-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .hero {
+                padding: 75px 7%;
+            }
+
+            section:not(.hero) {
+                padding: 60px 7%;
+            }
+
+            .skills-grid,
+            .project-grid,
+            .cert-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .section-heading h2 {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a href="#home" class="site-name">
+            Siddhant Tripathi<span>.</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certificates</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button type="button" id="themeToggle" class="theme-toggle"
+                aria-label="Switch to dark mode" aria-pressed="false">
+            🌙 Dark Mode
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="intro">HELLO,I'M</p>
+
+                <h1>
+                    Siddhant<br>
+                    <span>Tripathi.</span>
+                </h1>
+
+                <h2>Student. Developer. Lifelong Learner.</h2>
+
+                <p>
+                    I am a B.Sc. Information Technology student
+                    interested in software development, Artificial
+                    Intelligence and modern web technologies.
+                    I enjoy learning new skills and building
+                    practical digital solutions.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn">
+                        Explore My Projects →
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+
+            <div class="section-heading">
+                <small>01 / ABOUT ME</small>
+                <h2>Getting to know me.</h2>
+                <p>A little about my education and interests.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <article class="about-card">
+
+                    <h3>Who I Am</h3>
+
+                    <p>
+                        I am Siddhant Dindayal Tripathi, a B.Sc.
+                        Information Technology student at Mumbai
+                        University. I have a strong interest in
+                        programming, software development, Artificial
+                        Intelligence and emerging technologies.
+                    </p>
+
+                    <p>
+                        I enjoy exploring new tools, developing
+                        practical projects and improving my technical
+                        knowledge through hands-on learning.
+                        My goal is to build a career in the IT industry.
+                    </p>
+
+                </article>
+
+                <article class="education-card">
+
+                    <h3>Education</h3>
+
+                    <h4>B.Sc. Information Technology</h4>
+
+                    <p>Thakur Shyam Narayan Degree College</p>
+                    <p>Mumbai University</p>
+                    <p>2024 – 2027</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+
+            <div class="section-heading">
+                <small>02 / MY TOOLKIT</small>
+                <h2>Skills & Technologies.</h2>
+                <p>Technologies and concepts I am exploring.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <h3>Programming</h3>
+                    <p>Core Java, Dart</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Java Concepts</h3>
+                    <p>OOP, Collections, Exception Handling, File Handling</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, MERN Stack Learning</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Mobile Development</h3>
+                    <p>Flutter and Dart</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Database</h3>
+                    <p>JDBC Basics, MongoDB Learning</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Professional Skills</h3>
+                    <p>Problem Solving, Analytical Thinking, Debugging</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects" id="projects">
+
+            <div class="section-heading">
+                <small>03 / SELECTED WORK</small>
+                <h2>Things I've worked on.</h2>
+                <p>Practical ideas and projects from my learning journey.</p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        EXPENSE TRACKER
+                    </div>
+
+                    <div class="project-content">
+
+                        <small>PROJECT 01</small>
+
+                        <h3>Expense Tracker</h3>
+
+                        <p>
+                            An expense management application that
+                            allows users to add, edit and delete
+                            income and expense records.
+                        </p>
+
+                        <span class="tech">Expense Management</span>
+
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        EXAM COUNTDOWN
+                    </div>
+
+                    <div class="project-content">
+
+                        <small>PROJECT 02</small>
+
+                        <h3>Exam Countdown App</h3>
+
+                        <p>
+                            A mobile application developed to help
+                            students track the time remaining before
+                            their upcoming examinations.
+                        </p>
+
+                        <span class="tech">Dart · Flutter</span>
+
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        WEB PORTFOLIO
+                    </div>
+
+                    <div class="project-content">
+
+                        <small>PROJECT 03</small>
+
+                        <h3>Personal Portfolio</h3>
+
+                        <p>
+                            A responsive personal website showcasing
+                            my education, technical skills, projects
+                            and professional profile.
                         </p>
 
                         <span class="tech">HTML · CSS</span>
